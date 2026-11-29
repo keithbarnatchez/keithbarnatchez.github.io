@@ -4,6 +4,8 @@ title: Research
 
 [Google scholar](https://scholar.google.com/citations?user=af7SiOgAAAAJ&hl=en)
 
+- Wang, M., Stuart, E. A., **Barnatchez, K.** *Addressing Missing Exposures in Causal Inference: A Practical Guide.* arXiv preprint arXiv:2611.33336. [[arXiv link]](https://arxiv.org/abs/2611.33336).
+
 - Kim, R., Santacatterina, M., Zabih, R., **Barnatchez, K.** *Reinforcement Learning Under Runtime Confounding: Policy Learning and Off-Policy Evaluation* arXiv preprint arXiv:2610.40056. [[arXiv link]](https://arxiv.org/abs/2610.40056)
 
 - **Barnatchez, K.**, Butler, B., Geller, J. A., Stuart, E. A. *Characterizing Survivor Principal Strata Over Time: Identification, Efficient Estimation, and Sensitivity Analysis.* arXiv preprint arXiv:2609.37821. [[arXiv link]](https://arxiv.org/pdf/2609.37821).
