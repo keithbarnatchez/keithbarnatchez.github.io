@@ -4,6 +4,8 @@ title: Research
 
 [Google scholar](https://scholar.google.com/citations?user=af7SiOgAAAAJ&hl=en)
 
+- Wang, N., Josey, K. P., Bekelman, D., **Barnatchez, K.** *Adaptive Data Fusion with Misaligned Outcomes Using Control Variates.* arXiv preprint arXiv:2612.17615. [[arXiv link]](https://arxiv.org/abs/2612.17615).
+
 - Wang, M., Stuart, E. A., **Barnatchez, K.** *Addressing Missing Exposures in Causal Inference: A Practical Guide.* arXiv preprint arXiv:2611.33336. [[arXiv link]](https://arxiv.org/abs/2611.33336).
 
 - Kim, R., Santacatterina, M., Zabih, R., **Barnatchez, K.** *Reinforcement Learning Under Runtime Confounding: Policy Learning and Off-Policy Evaluation* arXiv preprint arXiv:2610.40056. [[arXiv link]](https://arxiv.org/abs/2610.40056)
